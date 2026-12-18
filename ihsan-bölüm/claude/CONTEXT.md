@@ -18,3 +18,4 @@ Read this first in every new session.
 - We go step by step. Ihsan explains the next step, then we build it.
 - Keep the code as simple as possible: plain Python, no niche libraries or tricks.
 - Ihsan has no biology background, so point out anything that doesn't make sense biologically.
+- `PROMPTS.md`: log of every prompt Ihsan sends (exact text, no Claude output). Append each new prompt.
